@@ -1,0 +1,5 @@
+channel,sessions,viewed,carted,checkout,purchased,viewed_step_rate,carted_step_rate,checkout_step_rate,purchased_step_rate,session_conversion_rate
+direct,6461,6461,3551,1864,1399,1.0,0.549605,0.524923,0.750536,0.21653
+paid,6390,6390,3545,1849,1400,1.0,0.554773,0.52158,0.757166,0.219092
+search,6592,6592,3612,1907,1427,1.0,0.547937,0.527962,0.748296,0.216475
+social,6557,6557,3663,1906,1446,1.0,0.55864,0.520339,0.758657,0.220528

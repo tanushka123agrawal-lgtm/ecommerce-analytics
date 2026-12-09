@@ -1,0 +1,17 @@
+{
+  "rows_loaded": {
+    "products": 8,
+    "customers": 6500,
+    "sessions": 26000,
+    "events": 53569,
+    "orders": 5672,
+    "inventory": 8
+  },
+  "orders_and_clickstream_rows": 59241,
+  "report_rows": {
+    "funnel_by_channel": 4,
+    "cohort_retention": 21,
+    "product_operations": 8,
+    "ab_experiment": 1
+  }
+}

@@ -1,0 +1,2 @@
+a_exposures,a_converted,a_rate,b_exposures,b_converted,b_rate,b_minus_a_percentage_points,ci95_low_points,ci95_high_points,p_value,srm_p_value,experiment_check
+3152,623,0.197652,3227,712,0.220638,2.299,0.304,4.294,0.024049,0.347709,synthetic demonstration only

@@ -1,0 +1,9 @@
+product_id,name,category,snapshot_date,on_hand,orders_30d,units_30d,sales_cents_30d,delivered,delivered_on_time,open_overdue,days_inventory_cover,inventory_status,delivered_on_time_rate
+1,Desk lamp,Home,2025-07-01,0,114,186,595200,104,71,2,0.0,out of stock,0.682692
+2,Travel mug,Home,2025-07-01,9,113,187,317900,92,59,6,1.44,low cover,0.641304
+3,Canvas tote,Accessories,2025-07-01,22,132,215,258000,120,83,3,3.07,low cover,0.691667
+4,Laptop sleeve,Accessories,2025-07-01,45,114,193,501800,92,65,5,6.99,low cover,0.706522
+5,USB hub,Electronics,2025-07-01,100,129,202,585800,118,79,2,14.85,ok,0.669492
+6,Mechanical keyboard,Electronics,2025-07-01,220,105,168,1159200,95,62,2,39.29,ok,0.652632
+7,Running belt,Outdoors,2025-07-01,360,115,186,334800,109,75,0,58.06,ok,0.688073
+8,Bicycle light,Outdoors,2025-07-01,500,109,182,436800,94,67,1,82.42,ok,0.712766
